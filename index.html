@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام إدارة التعلم | LMS</title>
+    <style>
+        /* تنسيقات سريعة لجعل الصفحة تبدو احترافية */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav {
+            background: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .card h3 { color: #2c3e50; }
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        .btn:hover { background: #2980b9; }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #2c3e50;
+            color: white;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>منصة التعلم الذكي - LMS</h1>
+</header>
+
+<nav>
+    <a href="#">الرئيسية</a>
+    <a href="#">المقررات الدراسية</a>
+    <a href="#">الطلاب</a>
+    <a href="#">التقارير</a>
+</nav>
+
+<div class="container">
+    <div class="card">
+        <h3>مقرراتي الدراسية</h3>
+        <p>لديك 5 مقررات نشطة حالياً.</p>
+        <a href="#" class="btn">عرض المقررات</a>
+    </div>
+
+    <div class="card">
+        <h3>المهام والواجبات</h3>
+        <p>هناك 3 واجبات جديدة في انتظار التصحيح.</p>
+        <a href="#" class="btn">ابدأ التصحيح</a>
+    </div>
+
+    <div class="card">
+        <h3>إدارة المستخدمين</h3>
+        <p>إضافة طلاب جدد أو تعديل بيانات المعلمين.</p>
+        <a href="#" class="btn">إدارة الأعضاء</a>
+    </div>
+</div>
+
+<footer>
+    <p>جميع الحقوق محفوظة &copy; 2026 - نظام إدارة التعلم</p>
+</footer>
+
+</body>
+</html>
